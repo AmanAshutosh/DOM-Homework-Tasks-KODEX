@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+.center{
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;   
+    justify-content: center;  
+    align-items: center;      
+    height: 100vh;   
+} 
+ 
+
+.box{
+    height: 250px;
+    width: 250px;
+    background-color: lightseagreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    color: black;
+    font-size: 20px;
+}
+
+.btn{
+    padding: 10px 20px;
+    font-size: 20px;
+
+}
+
+
+
